@@ -93,6 +93,20 @@ import Link from '@docusaurus/Link';
           <span className="minutes-row__arrow" aria-hidden="true">→</span>
         </Link>
       </li>
+      <li>
+        <Link className="minutes-row" to="/docs/minutes/minute-16">
+          <time dateTime="2026-11-25">2026-11-25</time>
+          <span className="minutes-row__title">Minute 16 — Advisor Feedback, MVP Planning &amp; Task Distribution</span>
+          <span className="minutes-row__arrow" aria-hidden="true">→</span>
+        </Link>
+      </li>
+      <li>
+        <Link className="minutes-row" to="/docs/minutes/minute-17">
+          <time dateTime="2026-12-02">2026-12-02</time>
+          <span className="minutes-row__title">Minute 17 — Status Update, Engine Progress &amp; MVP Preparation</span>
+          <span className="minutes-row__arrow" aria-hidden="true">→</span>
+        </Link>
+      </li>
     </ul>
   </section>
 
@@ -124,6 +138,13 @@ import Link from '@docusaurus/Link';
         <Link className="minutes-row" to="/docs/minutes/minute-14">
           <time dateTime="2026-11-17">2026-11-17</time>
           <span className="minutes-row__title">Minute 14 — Team Workflow, PR Reviews &amp; Task Alignment</span>
+          <span className="minutes-row__arrow" aria-hidden="true">→</span>
+        </Link>
+      </li>
+      <li>
+        <Link className="minutes-row" to="/docs/minutes/minute-18">
+          <time dateTime="2026-12-08">2026-12-08</time>
+          <span className="minutes-row__title">Minute 18 — Status Update, Branch Integration &amp; MVP Presentation Preparation</span>
           <span className="minutes-row__arrow" aria-hidden="true">→</span>
         </Link>
       </li>
