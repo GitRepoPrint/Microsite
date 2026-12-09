@@ -68,6 +68,7 @@ const sidebars = {
         'minutes/advisors/minute-15',
         'minutes/advisors/minute-16',
         'minutes/advisors/minute-17',
+        'minutes/advisors/minute-19',
       ],
     },
     {

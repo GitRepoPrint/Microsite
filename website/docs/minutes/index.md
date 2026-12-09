@@ -107,6 +107,13 @@ import Link from '@docusaurus/Link';
           <span className="minutes-row__arrow" aria-hidden="true">→</span>
         </Link>
       </li>
+      <li>
+        <Link className="minutes-row" to="/docs/minutes/minute-19">
+          <time dateTime="2026-12-09">2026-12-09</time>
+          <span className="minutes-row__title">Minute 19 — Milestone 4 (MVP) Presentation Rehearsal &amp; Advisor Feedback</span>
+          <span className="minutes-row__arrow" aria-hidden="true">→</span>
+        </Link>
+      </li>
     </ul>
   </section>
 
